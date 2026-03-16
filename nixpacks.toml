@@ -1,0 +1,8 @@
+[phases.setup]
+nixPkgs = ['php', 'apache']
+
+[phases.build]
+cmds = ['php build.php']
+
+[start]
+cmd = 'apachectl -D FOREGROUND -c "DocumentRoot $(pwd)/public"'

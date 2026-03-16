@@ -1,7 +1,7 @@
 <?php
 // build.php
 
-$apiKey = 'c00302d3322b4493b2f164559261203'; // Your API Key
+$apiKey = getenv('c00302d3322b4493b2f164559261203');
 $cities = ['London', 'Tokyo', 'Sydney', 'New York'];
 $outputDir = __DIR__ . '/public';
 
